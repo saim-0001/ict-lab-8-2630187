@@ -1,1 +1,2 @@
 Git basics
+add, commit and push are the three main steps
