@@ -1,0 +1,1 @@
+A branch lets me edit files without changing main.
